@@ -6,7 +6,7 @@ Storage service is responsible for handling all data related requests. Mainly, t
 
 ## Endpoints
 
-### **GET/Storage/getPicture**
+### **GET/storage/getPicture**
 
 https://aqueous-thicket-19730.herokuapp.com/introsde/storage/getPicture
 
@@ -25,7 +25,7 @@ APPLICATION_JSON
 
 
 
-### **GET/Storage/getLunchRecipe**
+### **GET/storage/getLunchRecipe**
 
 https://aqueous-thicket-19730.herokuapp.com/introsde/storage/getLunchRecipe
 
@@ -44,7 +44,7 @@ APPLICATION_JSON
 
 
 
-### **GET/Storage/getDinnerRecipe**
+### **GET/storage/getDinnerRecipe**
 
 https://aqueous-thicket-19730.herokuapp.com/introsde/storage/getDinnerRecipe
 
@@ -63,7 +63,7 @@ APPLICATION_JSON
 
 
 
-### **GET/Storage/getPersonInfo/{personId}**
+### **GET/storage/getPersonInfo/{personId}**
 
 https://aqueous-thicket-19730.herokuapp.com/introsde/storage/getPersonInfo/1
 
@@ -82,7 +82,7 @@ APPLICATION_JSON
 
 
 
-### **POST/Storage/newMeasure/{personId}**
+### **POST/storage/newMeasure/{personId}**
 
 https://aqueous-thicket-19730.herokuapp.com/introsde/storage/newMeasure/{personId}
 
@@ -116,7 +116,7 @@ APPLICATION_JSON
 
 
 
-### **POST/Storage/newGoal/{personId}**
+### **POST/storage/newGoal/{personId}**
 
 https://aqueous-thicket-19730.herokuapp.com/introsde/storage/newGoal/{personId}
 
