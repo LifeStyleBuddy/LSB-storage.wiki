@@ -20,7 +20,7 @@ APPLICATION_JSON
 
 **Response example**
 
-{"picture_url":"https://pixabay.com/get/e13db90f29f21c2ad65a5854e7454595e472e2c818b5194492f4c079a3e4_640.jpg"}
+`{"picture_url":"https://pixabay.com/get/e13db90f29f21c2ad65a5854e7454595e472e2c818b5194492f4c079a3e4_640.jpg"}`
 
 
 
@@ -39,7 +39,7 @@ APPLICATION_JSON
 
 **Response example**
 
-{"ingredients":"1 head broccoli , about 300g, cut into small florets; 5 tbsp pesto; 8 rashers smoked bacon , cut into large pieces; 500.0g pack shaped pasta (we used farfalle); Grated parmesan , to serve; ","image":"https://www.edamam.com/web-img/b67/b67aa80e57fffe2bdfefede6835ac159.jpg","label":"Bacon & Broccoli Pasta","url":"http://www.bbcgoodfood.com/recipes/2017/bacon-and-broccoli-pasta"}
+`{"ingredients":"1 head broccoli , about 300g, cut into small florets; 5 tbsp pesto; 8 rashers smoked bacon , cut into large pieces; 500.0g pack shaped pasta (we used farfalle); Grated parmesan , to serve; ","image":"https://www.edamam.com/web-img/b67/b67aa80e57fffe2bdfefede6835ac159.jpg","label":"Bacon & Broccoli Pasta","url":"http://www.bbcgoodfood.com/recipes/2017/bacon-and-broccoli-pasta"}`
 
 
 
@@ -58,7 +58,7 @@ APPLICATION_JSON
 
 **Response example**
 
-{"ingredients":"1/2 lb aged manchego; Tomato sauce; 2 tablespoons olive oil; 1/2 cup piquillo pepper, sliced; 2 vidalia onions, finally sliced; 1/2 lb spanish chorizo; ","image":"https://www.edamam.com/web-img/323/32319a354b0dfd5f82085adb79ebc533.jpg","label":"Pizza with Chorizo, Piquillo Peppers, Caramelized Sweet Onions & Aged Manchego","url":"http://www.zencancook.com/2010/07/pizza-with-chorizo-piquillo-peppers-caramelized-sweet-onions-aged-manchego/"}
+`{"ingredients":"1/2 lb aged manchego; Tomato sauce; 2 tablespoons olive oil; 1/2 cup piquillo pepper, sliced; 2 vidalia onions, finally sliced; 1/2 lb spanish chorizo; ","image":"https://www.edamam.com/web-img/323/32319a354b0dfd5f82085adb79ebc533.jpg","label":"Pizza with Chorizo, Piquillo Peppers, Caramelized Sweet Onions & Aged Manchego","url":"http://www.zencancook.com/2010/07/pizza-with-chorizo-piquillo-peppers-caramelized-sweet-onions-aged-manchego/"}`
 
 
 
@@ -77,7 +77,7 @@ APPLICATION_JSON
 
 **Response example**
 
-{"birthdate":"06/08/1993 10:00:00","currentGoal":{"goal":[{"date":"03/01/2017 11:00:00","idGoal":4,"type":"steps","value":"7000","valueType":"double"},{"date":"09/08/2016 10:00:00","idGoal":2,"type":"cal","value":"1400","valueType":"double"}]},"currentHealth":{"measure":[{"date":"09/08/2016 10:00:00","idMeasure":1,"type":"weight","value":"90","valueType":"double"},{"date":"03/01/2017 11:00:00","idMeasure":3559,"type":"height","value":"174","valueType":"integer"}]},"email":"alessio.spallino@gmail.com","idPerson":1,"lastname":"SpallinoFFFFFFFFF","name":"Alessio"}
+`{"birthdate":"06/08/1993 10:00:00","currentGoal":{"goal":[{"date":"03/01/2017 11:00:00","idGoal":4,"type":"steps","value":"7000","valueType":"double"},{"date":"09/08/2016 10:00:00","idGoal":2,"type":"cal","value":"1400","valueType":"double"}]},"currentHealth":{"measure":[{"date":"09/08/2016 10:00:00","idMeasure":1,"type":"weight","value":"90","valueType":"double"},{"date":"03/01/2017 11:00:00","idMeasure":3559,"type":"height","value":"174","valueType":"integer"}]},"email":"alessio.spallino@gmail.com","idPerson":1,"lastname":"SpallinoFFFFFFFFF","name":"Alessio"}`
 
 
 
@@ -97,21 +97,21 @@ APPLICATION_JSON
 
 **Input example**
 
-{
-	"type":"weight",
-	"value":"59",
-	"valueType":"double"
-}
+`{`
+	`"type":"weight",`
+	`"value":"59",`
+	`"valueType":"double"`
+`}`
 
 **Response example**
 
-{
-  "date": "30/01/2017 02:10:32",
-  "idMeasure": 3608,
-  "type": "weight",
-  "value": "59",
-  "valueType": "double"
-}
+`{`
+  `"date": "30/01/2017 02:10:32",`
+  `"idMeasure": 3608,`
+  `"type": "weight",`
+  `"value": "59",`
+  `"valueType": "double"`
+`}`
 
 
 
@@ -131,18 +131,18 @@ APPLICATION_JSON
 
 **Input example**
 
-{
-	"type":"steps",
-	"value":"5900",
-	"valueType":"double"
-}
+`{`
+	`"type":"steps",`
+	`"value":"5900",`
+	`"valueType":"double"`
+`}`
 
 **Response example**
 
-{
-  "date": "30/01/2017 02:10:32",
-  "idMeasure": 3608,
-  "type": "steps",
-  "value": "5900",
-  "valueType": "double"
-}
+`{`
+  `"date": "30/01/2017 02:10:32",`
+  `"idMeasure": 3608,`
+  `"type": "steps",`
+  `"value": "5900",`
+  `"valueType": "double"`
+`}`
