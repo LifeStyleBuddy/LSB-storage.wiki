@@ -89,13 +89,12 @@ https://aqueous-thicket-19730.herokuapp.com/introsde/storage/newMeasure/{personI
 **Description**
 
 This method give the possibility to create a new measure.
-Input: json object
 
 **Content type**
 
 APPLICATION_JSON
 
-**Input example**
+**Body example**
 
 `{`
 	`"type":"weight",`
@@ -123,13 +122,12 @@ https://aqueous-thicket-19730.herokuapp.com/introsde/storage/newGoal/{personId}
 **Description**
 
 This method give the possibility to create a new goal for a specific user ( {personId} ).
-Input: json object
 
 **Content type**
 
 APPLICATION_JSON
 
-**Input example**
+**Body example**
 
 `{`
 	`"type":"steps",`
